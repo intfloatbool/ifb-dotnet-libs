@@ -6,7 +6,10 @@
 
 Каждая библиотека проверяется тестами.
 
-# Список библиотек
+# Исследования
 
-`researches/xxx` - TODO
-`performance/xxx` - TODO
+- `researches/NetStdUsage` - примеры использования стандартной библиотеки через тест, например `ArrayPool<T>`. Имена проектов - `{STD_CLASS_NAME}StdUsage` , где 
+`{STD_CLASS_NAME}` имя класса из стандартной библиотеки.
+
+# Список библиотек
+- `performance/xxx` - TODO
