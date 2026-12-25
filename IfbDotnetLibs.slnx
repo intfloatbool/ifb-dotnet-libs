@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Performance/PerfObjectPool.Tests/PerfObjectPool.Tests.csproj" />
+  <Project Path="Performance/PerfObjectPool/PerfObjectPool.csproj" />
+</Solution>
