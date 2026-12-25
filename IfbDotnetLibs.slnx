@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Performance/PerfObjectPool.Tests/PerfObjectPool.Tests.csproj" />
   <Project Path="Performance/PerfObjectPool/PerfObjectPool.csproj" />
+  <Project Path="Researches/NetStdUsage.Tests/NetStdUsage.Tests.csproj" />
+  <Project Path="Researches/NetStdUsage/NetStdUsage.csproj" />
 </Solution>
